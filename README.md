@@ -2,11 +2,15 @@
 
 **Épületfelmérés 360°-os panorámafotókból, a böngészőben.**
 
+### ▶ [A 360Measure megnyitása](https://luftaffe750.github.io/360Measure/)
+
+Chrome vagy Edge ajánlott, telepíteni nem kell.
+
 A 360Measure-ben a panorámafotón kattintva mérhetsz, és felépítheted a helyiségek méretarányos modelljét. Ebből alaprajz, 3D nézet, virtuális bejárás és adatexport készül. A projekt a saját gépeden marad: a program nem tölt fel fotót vagy mérési adatot.
 
 ![A mintalakás 3D nézete](kepek/3d-nezet.jpg)
 
-> **Tesztverzió (0.1.0).** A mérés pontosságát valódi helyszíni felmérésen még nem ellenőriztük. Fontos méretet mindig mérj le a helyszínen is.
+> **Tesztverzió (0.1.0).** Fontos méretet mindig mérj le a helyszínen is.
 
 ## Mire jó?
 
@@ -69,7 +73,6 @@ Saját felméréshez 2:1 arányú (equirektanguláris) JPG vagy PNG panoráma ke
 
 ## Ismert korlátok
 
-- A DXF-exportot AutoCAD-ben még nem próbáltuk ki.
 - A 3D nézetben csak olyan helyiség falai látszanak, amelynek mennyezete is van; az ajtólapok nem látszanak.
 - IFC-export és 3D bútorok még nincsenek.
 
